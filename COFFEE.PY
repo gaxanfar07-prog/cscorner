@@ -1,0 +1,5 @@
+milk=input('enter quantity of milk  ')
+sugar=input('enter quantity of sugar  ')
+ice=input('enter quantity of ice ')
+cofee=('enter quantity of cofee-powder ')
+print(milk,sugar,ice,cofee )

@@ -1,0 +1,5 @@
+is_written_cleared=True
+is_interview_cleared=True
+is_rba_certificate=True
+result=is_written_cleared and is_interview_cleared and is_rba_certificate
+print(result)

@@ -1,0 +1,6 @@
+name=input('enter your name  ')
+adress=input('enter your adress   ')
+course=input('enter your course  ')
+print(name)
+print(adress)
+print(course)
